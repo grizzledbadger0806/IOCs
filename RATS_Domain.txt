@@ -155,8 +155,6 @@ a1.ty54fgd435.my
 a1.ue886578433.online
 a1.vrr8345.site
 a2d.pw
-adguardns.com
-adguardns.org
 api.androiddevpool.com
 api.cloudvflare.com
 api.failproxy.space
