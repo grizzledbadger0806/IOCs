@@ -13,3 +13,5 @@ wavebrowserpro.com
 wavesor.co
 wavesor.com
 wav-installer.s3.amazonaws.com
+cdn2.printwithblazer.com
+printwithblazer.com
